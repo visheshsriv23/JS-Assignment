@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="myDIV" class="header">
+        <h2>My To Do List</h2>
+        <input type="text" id="myInput" placeholder="Title...">
+        <select id="category">
+          <option class="option" value="Personal">Personal</option>
+          <option class="option" value="Books to read">Books to read</option>
+          <option class="option" value="To Buy">To Buy</option>
+        </select>
+        <span onclick="newElement()" class="addBtn">Add</span>
+      </div>
+      <div class="list-header">
+        <span>Task</span>
+        <span>Category</span>
+      </div>
+      
+      <ul id="myUL">
+        <li><span class="task">Hit the gym</span><span class="cat">Personal</span></li>
+        <li class="checked"><span class="task">Pay bills</span><span class="cat">Personal</span></li>
+        <li><span class="task">Meet George</span><span class="cat">Personal</span></li>
+        <li><span class="task">Buy eggs</span><span class="cat">To Buy</span></li>
+        <li><span class="task">Read a book</span><span class="cat">Books to read</span></li>
+        <li><span class="task">Organize office</span><span class="cat">Personal</span></li>
+      </ul>
+      <script src="app.js"></script>
+</body>
+</html>
