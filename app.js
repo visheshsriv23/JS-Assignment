@@ -17,10 +17,10 @@ for(let i=0; i<close.length; i++){
 
 let check = document.querySelector('ul');
 check.addEventListener('click', function(val){
-    if(val.target.tagName === 'li'){
+    if(val.target.tagName === 'LI'){
         val.target.classList.toggle('checked');
     }
-    else if(val.target.className === 'task'){
+    else if(val.target.parentElement.tagName === 'LI'){
         val.target.parentElement.classList.toggle('checked');
     }
  }, false);
@@ -51,12 +51,16 @@ function newElement(){
     let txt = document.createTextNode("X");
     span.className = "close";
     span.appendChild(txt);
+    span.onclick = function(){
+        li.remove();
+    }
     li.appendChild(span);
 
-    span.onclick = function(){
-        let div = this.parentElement;
-        div.style.display = none;
-    }
+    // span.onclick = function(){
+    //     let div = this.parentElement;
+    //     div.style.display = none;
+    // }
+    document.getElementById("myUL").appendChild(li);
     document.getElementById("myInput").value = "";
     document.getElementById("category").selectedIndex = 0;
 }
